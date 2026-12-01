@@ -113,7 +113,7 @@
         {
           "rot": "Terminal · las dos ramas",
           "icone": "play",
-          "conteudo": "cd ~/projetos/formacao-webmcp-base-v72/kit\nnode detectar.mjs depois; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-base-v72/kit\nnode detectar.mjs depois; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -248,12 +248,12 @@
         },
         {
           "t": "Curso 1 de la formación: servidor MCP de tu servicio",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-base-v72/
           "icone": "seta"
         },
         {
           "t": "Curso 2 de la formación: WebMCP en tu sitio",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-base-v72/
           "icone": "seta"
         }
       ]

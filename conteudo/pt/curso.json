@@ -1,7 +1,7 @@
 {
   "id": "formacao-webmcp-base-v72",
   "lang": "pt-BR",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-base-v72/
   "nome": "Base: como os agentes usam um site hoje",
   "sub": "Formaçêo WebMCP · curso 0",
   "volta": {
@@ -13,9 +13,9 @@
     "t": "Curso 0 de 6",
     "texto": "O kit deste curso: a página de exemplo e os scripts que mostram o seu site como um agente vê. Tudo local, sem chamar modelo, testado em 19/10/2026.",
     "link": "Abrir a pasta kit/ no GitHub",
-    "href": "https://github.com/linnoff88-dev/formacao-webmcp-base-v72/tree/main/kit"
+    "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-base-v72/tree/main/kit"
   },
-  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · Formaçêo WebMCP, curso 0 de 6 · <a href=\"https://eventos.ARCKHÉ.pro/webmcp/\">eventos.ARCKHÉ.pro/webmcp</a> · <a href=\"https://github.com/linnoff88-dev/formacao-webmcp-base-v72/tree/main/kit\">kit do curso no GitHub</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · Formaçêo WebMCP, curso 0 de 6 · <a href=\"https://eventos.ARCKHÉ.pro/webmcp/\">eventos.ARCKHÉ.pro/webmcp</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-formacao-webmcp-base-v72/tree/main/kit\">kit do curso no GitHub</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a>",
   "videos": {
     "webmcp-short": {
       "titulo": "WebMCP em 30 segundos",

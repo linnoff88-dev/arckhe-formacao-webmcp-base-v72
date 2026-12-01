@@ -108,7 +108,7 @@
         {
           "rot": "Terminal · tree and screen",
           "icone": "lupa",
-          "conteudo": "cd ~/projetos/formacao-webmcp-base-v72/kit\nnode arvore.mjs antes --tela ${TMPDIR:-/tmp}/tela-antes.png; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-base-v72/kit\nnode arvore.mjs antes --tela ${TMPDIR:-/tmp}/tela-antes.png; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -226,7 +226,7 @@
       "links": [
         {
           "t": "Course kit: arvore.mjs",
-          "href": "https://github.com/linnoff88-dev/formacao-webmcp-base-v72/blob/main/kit/arvore.mjs",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-base-v72/blob/main/kit/arvore.mjs",
           "icone": "arquivo"
         },
         {
@@ -241,7 +241,7 @@
         },
         {
           "t": "Course 3 of the program: browser agents against your site",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-base-v72/
           "icone": "seta"
         }
       ]

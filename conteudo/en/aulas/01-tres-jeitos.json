@@ -108,7 +108,7 @@
         {
           "rot": "Terminal · install",
           "icone": "terminal",
-          "conteudo": "[ -d ~/projetos/formacao-webmcp-base-v72 ] || git clone -q https://github.com/linnoff88-dev/formacao-webmcp-base-v72 ~/projetos/formacao-webmcp-base-v72\ncd ~/projetos/formacao-webmcp-base-v72/kit\nnpm ci --no-audit --no-fund && npx playwright install chromium\nnode -e \"import('playwright').then(p => console.log('playwright pronto:', p.chromium.executablePath().split('/').slice(-3).join('/')))\""
+          "conteudo": "[ -d ~/projetos/formacao-webmcp-base-v72 ] || git clone -q https://github.com/linnoff88-dev/arckhe-formacao-webmcp-base-v72 ~/projetos/formacao-webmcp-base-v72\ncd ~/projetos/arckhe-formacao-webmcp-base-v72/kit\nnpm ci --no-audit --no-fund && npx playwright install chromium\nnode -e \"import('playwright').then(p => console.log('playwright pronto:', p.chromium.executablePath().split('/').slice(-3).join('/')))\""
         }
       ],
       "saida": {
@@ -129,7 +129,7 @@
         {
           "rot": "Terminal · depois and antes",
           "icone": "play",
-          "conteudo": "cd ~/projetos/formacao-webmcp-base-v72/kit\nfor p in depois antes; do echo \"## $p.html\"; node tres-jeitos.mjs $p; echo \"saída: $?\"; done"
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-base-v72/kit\nfor p in depois antes; do echo \"## $p.html\"; node tres-jeitos.mjs $p; echo \"saída: $?\"; done"
         }
       ],
       "saida": {
@@ -154,12 +154,12 @@
         {
           "rot": "Terminal · a public site",
           "icone": "play",
-          "conteudo": "cd ~/projetos/formacao-webmcp-base-v72/kit\nnode tres-jeitos.mjs https://ARCKHÉ AI/; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-base-v72/kit\nnode tres-jeitos.mjs https://ARCKHÉ AI/; echo \"saída: $?\""
         },
         {
           "rot": "Template · your site",
           "icone": "copiar",
-          "conteudo": "cd ~/projetos/formacao-webmcp-base-v72/kit\nnode tres-jeitos.mjs https://<your-site>/<page with a form>; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-base-v72/kit\nnode tres-jeitos.mjs https://<your-site>/<page with a form>; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -286,7 +286,7 @@
       "links": [
         {
           "t": "Course kit: tres-jeitos.mjs",
-          "href": "https://github.com/linnoff88-dev/formacao-webmcp-base-v72/blob/main/kit/tres-jeitos.mjs",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-base-v72/blob/main/kit/tres-jeitos.mjs",
           "icone": "arquivo"
         },
         {
@@ -301,7 +301,7 @@
         },
         {
           "t": "ARCKHÉSEO Program: AEO and GEO without the myths (the \"read\" way)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-base-v72/
           "icone": "seta"
         }
       ]

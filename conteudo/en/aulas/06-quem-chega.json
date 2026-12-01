@@ -137,12 +137,12 @@
         {
           "rot": "Terminal · the example robots.txt",
           "icone": "lupa",
-          "conteudo": "cd ~/projetos/formacao-webmcp-base-v72/kit\npython3 robots.py site/robots.txt; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-base-v72/kit\npython3 robots.py site/robots.txt; echo \"saída: $?\""
         },
         {
           "rot": "Template · your site",
           "icone": "copiar",
-          "conteudo": "cd ~/projetos/formacao-webmcp-base-v72/kit\npython3 robots.py https://<your-site>/robots.txt; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-base-v72/kit\npython3 robots.py https://<your-site>/robots.txt; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -267,7 +267,7 @@
       "links": [
         {
           "t": "ARCKHÉSEO Program: robots.txt by purpose (subject owner)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-base-v72/
           "icone": "seta"
         },
         {
@@ -282,7 +282,7 @@
         },
         {
           "t": "Course 4 of the program: security and trust between site and agent",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-base-v72/
           "icone": "seta"
         }
       ]

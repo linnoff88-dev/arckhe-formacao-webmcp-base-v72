@@ -147,12 +147,12 @@
         {
           "rot": "Terminal · empty template and filled-in example",
           "icone": "check",
-          "conteudo": "cd ~/projetos/formacao-webmcp-base-v72/kit\npython3 conferir-plano.py plano-modelo.md; echo \"saída: $?\"\npython3 conferir-plano.py exemplo-plano.md; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-base-v72/kit\npython3 conferir-plano.py plano-modelo.md; echo \"saída: $?\"\npython3 conferir-plano.py exemplo-plano.md; echo \"saída: $?\""
         },
         {
           "rot": "Template · your plan",
           "icone": "copiar",
-          "conteudo": "cp ~/projetos/formacao-webmcp-base-v72/kit/plano-modelo.md ~/meu-plano.md\n# fill in ~/meu-plano.md with the outputs from lessons 1 to 7\npython3 ~/projetos/formacao-webmcp-base-v72/kit/conferir-plano.py ~/meu-plano.md; echo \"saída: $?\""
+          "conteudo": "cp ~/projetos/arckhe-formacao-webmcp-base-v72/kit/plano-modelo.md ~/meu-plano.md\n# fill in ~/meu-plano.md with the outputs from lessons 1 to 7\npython3 ~/projetos/arckhe-formacao-webmcp-base-v72/kit/conferir-plano.py ~/meu-plano.md; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -267,12 +267,12 @@
       "links": [
         {
           "t": "Next: course 1 · MCP server for your service",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-base-v72/
           "icone": "seta"
         },
         {
           "t": "Course 2 · WebMCP on your site",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-base-v72/
           "icone": "seta"
         },
         {
@@ -282,7 +282,7 @@
         },
         {
           "t": "Course kit: plano-modelo.md and conferir-plano.py",
-          "href": "https://github.com/linnoff88-dev/formacao-webmcp-base-v72/tree/main/kit",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-base-v72/tree/main/kit",
           "icone": "arquivo"
         }
       ]

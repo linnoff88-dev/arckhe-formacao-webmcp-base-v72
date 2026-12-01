@@ -115,7 +115,7 @@
         {
           "rot": "Terminal · read the state",
           "icone": "lupa",
-          "conteudo": "bash ~/projetos/formacao-webmcp-base-v72/kit/estado.sh; echo \"saída: $?\""
+          "conteudo": "bash ~/projetos/arckhe-formacao-webmcp-base-v72/kit/estado.sh; echo \"saída: $?\""
         },
         {
           "rot": "Template · dated note for the plan",
@@ -263,7 +263,7 @@
         },
         {
           "t": "ARCKHÉSEO Program: WebMCP as preparation, for the site owner",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-base-v72/
           "icone": "seta"
         }
       ]

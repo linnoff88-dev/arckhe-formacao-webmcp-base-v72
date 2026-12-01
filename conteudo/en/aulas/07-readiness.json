@@ -85,7 +85,7 @@
           },
           {
             "rot": "Common mistake: skipping npm ci",
-            "html": "<pre>node:internal/modules/package_json_reader:316\n  throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);\n        ^\n\nError [ERR_MODULE_NOT_FOUND]: Cannot find package '@sparticuz/chromium' imported from /tmp/ensaio-formacao-webmcp-base-v72/webmcp-readiness/lib/readiness.mjs\n    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:316:9)\nsaída: 1</pre><p>Without the scanner's dependencies installed, Node can't find <code>@sparticuz/chromium</code> and stops at the import. Run the whole block: <code>npm ci</code> is part of it.</p>"
+            "html": "<pre>node:internal/modules/package_json_reader:316\n  throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);\n        ^\n\nError [ERR_MODULE_NOT_FOUND]: Cannot find package '@sparticuz/chromium' imported from /tmp/ensaio-arckhe-formacao-webmcp-base-v72/webmcp-readiness/lib/readiness.mjs\n    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:316:9)\nsaída: 1</pre><p>Without the scanner's dependencies installed, Node can't find <code>@sparticuz/chromium</code> and stops at the import. Run the whole block: <code>npm ci</code> is part of it.</p>"
           }
         ]
       }
@@ -98,7 +98,7 @@
         {
           "rot": "Terminal · before and after",
           "icone": "play",
-          "conteudo": "E=${TMPDIR:-/tmp}/ensaio-formacao-webmcp-base-v72\ncd ~/projetos/formacao-webmcp-base-v72/kit\nfor p in antes depois; do node readiness-local.mjs $E/webmcp-readiness $p; echo \"saída: $?\"; done"
+          "conteudo": "E=${TMPDIR:-/tmp}/ensaio-formacao-webmcp-base-v72\ncd ~/projetos/arckhe-formacao-webmcp-base-v72/kit\nfor p in antes depois; do node readiness-local.mjs $E/webmcp-readiness $p; echo \"saída: $?\"; done"
         }
       ],
       "saida": {
@@ -119,12 +119,12 @@
         {
           "rot": "Terminal · a public site",
           "icone": "play",
-          "conteudo": "E=${TMPDIR:-/tmp}/ensaio-formacao-webmcp-base-v72\ncd ~/projetos/formacao-webmcp-base-v72/kit\nnode readiness-local.mjs $E/webmcp-readiness https://ARCKHÉ AI/ --json ${TMPDIR:-/tmp}/readiness-ARCKHÉ.json; echo \"saída: $?\""
+          "conteudo": "E=${TMPDIR:-/tmp}/ensaio-formacao-webmcp-base-v72\ncd ~/projetos/arckhe-formacao-webmcp-base-v72/kit\nnode readiness-local.mjs $E/webmcp-readiness https://ARCKHÉ AI/ --json ${TMPDIR:-/tmp}/readiness-ARCKHÉ.json; echo \"saída: $?\""
         },
         {
           "rot": "Template · your site",
           "icone": "copiar",
-          "conteudo": "E=${TMPDIR:-/tmp}/ensaio-formacao-webmcp-base-v72\ncd ~/projetos/formacao-webmcp-base-v72/kit\nnode readiness-local.mjs $E/webmcp-readiness https://<your-site>/ --json ~/readiness-<your-site>.json; echo \"saída: $?\""
+          "conteudo": "E=${TMPDIR:-/tmp}/ensaio-formacao-webmcp-base-v72\ncd ~/projetos/arckhe-formacao-webmcp-base-v72/kit\nnode readiness-local.mjs $E/webmcp-readiness https://<your-site>/ --json ~/readiness-<your-site>.json; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -255,12 +255,12 @@
         },
         {
           "t": "ARCKHÉSEO Program: agent-ready and the score weights",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-base-v72/
           "icone": "seta"
         },
         {
           "t": "Course kit: readiness-local.mjs",
-          "href": "https://github.com/linnoff88-dev/formacao-webmcp-base-v72/blob/main/kit/readiness-local.mjs",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-base-v72/blob/main/kit/readiness-local.mjs",
           "icone": "arquivo"
         }
       ]

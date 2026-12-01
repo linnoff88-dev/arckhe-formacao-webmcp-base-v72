@@ -91,7 +91,7 @@
         {
           "rot": "Terminal · check depois.html",
           "icone": "play",
-          "conteudo": "cd ~/projetos/formacao-webmcp-base-v72/kit\nnode arvore.mjs depois; echo \"saída: $?\""
+          "conteudo": "cd ~/projetos/arckhe-formacao-webmcp-base-v72/kit\nnode arvore.mjs depois; echo \"saída: $?\""
         }
       ],
       "saida": {
@@ -116,7 +116,7 @@
         {
           "rot": "Terminal · copy and check",
           "icone": "terminal",
-          "conteudo": "O=${TMPDIR:-/tmp}/oficina\nmkdir -p $O && cp ~/projetos/formacao-webmcp-base-v72/kit/site/antes.html $O/\ncd ~/projetos/formacao-webmcp-base-v72/kit\nnode arvore.mjs $O/antes.html | tail -3; echo \"saída: ${PIPESTATUS[0]}\""
+          "conteudo": "O=${TMPDIR:-/tmp}/oficina\nmkdir -p $O && cp ~/projetos/arckhe-formacao-webmcp-base-v72/kit/site/antes.html $O/\ncd ~/projetos/arckhe-formacao-webmcp-base-v72/kit\nnode arvore.mjs $O/antes.html | tail -3; echo \"saída: ${PIPESTATUS[0]}\""
         }
       ],
       "saida": {
@@ -247,12 +247,12 @@
         },
         {
           "t": "Course kit: antes.html and depois.html",
-          "href": "https://github.com/linnoff88-dev/formacao-webmcp-base-v72/tree/main/kit/site",
+          "href": "https://github.com/linnoff88-dev/arckhe-formacao-webmcp-base-v72/tree/main/kit/site",
           "icone": "arquivo"
         },
         {
           "t": "ARCKHÉSEO Program: the shallow page and what the bot reads",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-webmcp-base-v72/
           "icone": "seta"
         }
       ]

@@ -1,18 +1,47 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agendar revisêo · Oficina Pedal Livre</title>
 <!-- Página de exemplo do curso (fictícia). Versêo "depois": mesma tela, com HTML semântico e rótulos. -->
 <style>
-  body { font-family: system-ui, sans-serif; background: #0c0c10; color: #eee; margin: 0; padding: 24px; }
+  body { font-family: system-ui, sans-serif; background: #0a0a14; color: #eee; margin: 0; padding: 24px; }
   main { max-width: 420px; background: #18181f; padding: 20px; border-radius: 10px; }
   h1 { font-size: 26px; margin: 0 0 12px; }
   label { display: block; margin-top: 10px; }
   input, select { display: block; width: 100%; margin: 4px 0; padding: 8px; box-sizing: border-box; }
-  button { width: 100%; margin-top: 14px; background: #FACC15; color: #0c0c10; padding: 10px; border: 0; border-radius: 6px; font-weight: 700; cursor: pointer; }
+  button { width: 100%; margin-top: 14px; background: #6C67BD; color: #0a0a14; padding: 10px; border: 0; border-radius: 6px; font-weight: 700; cursor: pointer; }
   output { display: block; margin-top: 12px; }
+
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
 </style>
 </head>
 <body>
