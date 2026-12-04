@@ -1,11 +1,11 @@
 ## árvore de acessibilidade · 9 linhas · 182 bytes
-- text: Agendar revisêo
+- text: Agendar revisão
 - img
 - textbox "Seu nome"
 - combobox:
   - option "Escolha" [selected]
-  - option "Revisêo básica"
-  - option "Revisêo completa"
+  - option "Revisão básica"
+  - option "Revisão completa"
 - textbox
 - text: Agendar
 ## tela · /tmp/tela-antes.png · 14536 bytes (o modelo teria de ler pixels)
@@ -16,7 +16,7 @@
   - <html> sem lang
   - sem <main>
   - sem <h1>
-  - <div> clicável que nêo é botêo ("Agendar")
+  - <div> clicável que não é botão ("Agendar")
   - campo #nome sem <label> (só placeholder)
   - campo #servico sem <label>
   - campo #data sem <label>
